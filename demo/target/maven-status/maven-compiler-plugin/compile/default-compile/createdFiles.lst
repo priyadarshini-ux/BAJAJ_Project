@@ -1,0 +1,8 @@
+com\example\demo\DemoApplication.class
+com\example\demo\dto\SubmissionRequest.class
+com\example\demo\service\QualifierService.class
+com\example\demo\config\AppConfig.class
+com\example\demo\dto\WebhookResponse.class
+com\example\demo\util\SqlQueries.class
+com\example\demo\dto\GenerateWebhookRequest.class
+config\HttpConfig.class
